@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Bóc Lì Xì - Chúc Mừng Năm Mới</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-front">
+                    <div class="envelope-top"></div>
+                    <div class="envelope-body">
+                        <div class="chinese-text">恭喜發財</div>
+                        <div class="vietnamese-text">Chúc Mừng Năm Mới</div>
+                    </div>
+                </div>
+                <div class="envelope-back"></div>
+            </div>
+        </div>
+
+        <div class="result-wrapper" id="resultWrapper" style="display: none;">
+            <div class="result-content">
+                <div class="result-icon">🎉</div>
+                <h2 class="result-title">Chúc Mừng!</h2>
+                <div class="result-amount" id="resultAmount">0 VNĐ</div>
+                <div class="result-message" id="resultMessage">Bạn đã nhận được lì xì!</div>
+                <button class="btn-share" id="shareBtn">Chia Sẻ</button>
+            </div>
+        </div>
+
+        <div class="choices-wrapper" id="choicesWrapper" style="display: none;">
+            <div class="choices-content">
+                <h2 class="choices-title">Chọn một lì xì của bạn!</h2>
+                <div class="choices-grid" id="choicesGrid">
+                    <!-- 3 lựa chọn sẽ được tạo bằng JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="message-wrapper" id="messageWrapper" style="display: none;">
+            <div class="message-content">
+                <div class="message-icon">⚠️</div>
+                <h3 class="message-title">Thông Báo</h3>
+                <p class="message-text" id="messageText"></p>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p>Nhấn vào phong bì để bóc lì xì</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
